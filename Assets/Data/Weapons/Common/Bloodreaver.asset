@@ -1,0 +1,38 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e8bf20749f608de4ab8ed3bdab0f2061, type: 3}
+  m_Name: Bloodreaver
+  m_EditorClassIdentifier: 
+  weaponName: Bloodreaver
+  description: A brutal blade that grows hungrier with every battle.
+  cultType: 5
+  orderType: 6
+  attackType: 0
+  damageType: 0
+  scalingAttribute: 0
+  weaponTier: 0
+  baseDamage: 10
+  baseCooldown: 0.2
+  attributeScaling: 1
+  lore: 'The weapon is said to be forged from iron recovered
+
+    from an ancient
+    battlefield. Some claim it remembers
+
+    every soul it has taken.'
+  behaviorType: 0
+  attackRange: 2.4
+  cleaveRadius: 1.3
+  projectilePrefab: {fileID: 0}
+  projectileSpeed: 8
+  projectileLifetime: 3
+  attackVisualPrefab: {fileID: 7618593490906700998, guid: db2b0dc2c4a49ba4da0f66dcca35903b, type: 3}

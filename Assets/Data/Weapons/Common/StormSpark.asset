@@ -1,0 +1,50 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e8bf20749f608de4ab8ed3bdab0f2061, type: 3}
+  m_Name: StormSpark
+  m_EditorClassIdentifier: 
+  weaponName: Storm Spark
+  description: 
+  cultType: 3
+  orderType: 3
+  attackType: 2
+  damageType: 1
+  scalingAttribute: 2
+  weaponTier: 0
+  baseDamage: 18
+  baseCooldown: 1.4
+  attributeScaling: 1
+  lore: 
+  behaviorType: 3
+  attackRange: 7
+  cleaveRadius: 1.3
+  projectilePrefab: {fileID: 8038328347286704134, guid: b40cfb2494104f44684a7ce37c056481, type: 3}
+  projectileSpeed: 10
+  projectileLifetime: 3
+  canPierce: 0
+  pierceCount: 0
+  canChain: 1
+  chainCount: 3
+  chainRadius: 3
+  chainDamageMultiplier: 0.7
+  chainEffectPrefab: {fileID: 5378723351836421901, guid: 52398dd9550c598498ae18a809335eb6, type: 3}
+  explodesOnHit: 0
+  explosionRadius: 1.5
+  explosionDamageMultiplier: 0.6
+  projectileVisualPrefab: {fileID: 9123961391078984212, guid: 03a932a593c737644b4dcfcfc96d571d, type: 3}
+  projectileVisualScale: {x: 1.5, y: 1.5, z: 1}
+  projectileVisualRotationOffset: 0
+  attackVisualPrefab: {fileID: 0}
+  appliesBleed: 0
+  bleedDamagePerTick: 5
+  bleedDuration: 3
+  bleedTickInterval: 1

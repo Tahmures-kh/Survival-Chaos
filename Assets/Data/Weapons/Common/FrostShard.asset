@@ -1,0 +1,72 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e8bf20749f608de4ab8ed3bdab0f2061, type: 3}
+  m_Name: FrostShard
+  m_EditorClassIdentifier: 
+  weaponName: Frost Shard
+  description: Fires an icy shard that slows enemies on hit.
+  cultType: 2
+  orderType: 3
+  attackType: 2
+  damageType: 1
+  scalingAttribute: 2
+  weaponTier: 0
+  behaviorType: 1
+  baseDamage: 7
+  baseCooldown: 0.85
+  attackRange: 5
+  attributeScaling: 0.95
+  projectilePrefab: {fileID: 7052280396792185701, guid: a4c909564a74d9142aefac5bce31ee8c, type: 3}
+  projectileVisualPrefab: {fileID: 8250101701280080437, guid: 39a0880c2a88dd343b559a6c3b92878a, type: 3}
+  projectileSpeed: 7.5
+  projectileLifetime: 2.4
+  projectileVisualScale: 0.75
+  projectileVisualRotationOffset: 0
+  pierceCount: 0
+  cleaveRadius: 2.5
+  attackVisualPrefab: {fileID: 0}
+  explodesOnHit: 0
+  explosionRadius: 2.5
+  explosionDamageMultiplier: 1
+  canChain: 0
+  chainCount: 2
+  chainRange: 4
+  chainRadius: 4
+  chainDamageMultiplier: 0.7
+  chainEffectPrefab: {fileID: 0}
+  canPierce: 0
+  appliesBleed: 0
+  bleedChance: 0
+  bleedDamage: 0
+  bleedDamagePerTick: 1
+  bleedDuration: 0
+  bleedTickInterval: 1
+  appliesBurn: 0
+  burnChance: 0
+  burnDamage: 0
+  burnDuration: 0
+  burnTickInterval: 1
+  appliesShock: 0
+  shockChance: 0
+  shockDuration: 0
+  appliesSlow: 1
+  slowChance: 1
+  slowPercent: 0.35
+  slowDuration: 1.8
+  appliesFreeze: 0
+  freezeChance: 0
+  freezeDuration: 0
+  appliesRoot: 0
+  rootChance: 0
+  rootDuration: 0
+  lore: A frozen fragment from Skadi's broken mirror. It remembers every step taken
+    across winter ground.

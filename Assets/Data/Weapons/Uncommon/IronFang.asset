@@ -1,0 +1,50 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e8bf20749f608de4ab8ed3bdab0f2061, type: 3}
+  m_Name: IronFang
+  m_EditorClassIdentifier: 
+  weaponName: Iron Fang
+  description: A sharper blade forged from battlefield scrap.
+  cultType: 5
+  orderType: 1
+  attackType: 0
+  damageType: 0
+  scalingAttribute: 0
+  weaponTier: 1
+  baseDamage: 12
+  baseCooldown: 1.1
+  attributeScaling: 1
+  lore: A weapon carried by scouts of the ruined Iron March.
+  behaviorType: 0
+  attackRange: 2.2
+  cleaveRadius: 1
+  projectilePrefab: {fileID: 0}
+  projectileSpeed: 8
+  projectileLifetime: 3
+  canPierce: 0
+  pierceCount: 0
+  canChain: 0
+  chainCount: 0
+  chainRadius: 3
+  chainDamageMultiplier: 0.7
+  chainEffectPrefab: {fileID: 0}
+  explodesOnHit: 0
+  explosionRadius: 1.5
+  explosionDamageMultiplier: 0.6
+  projectileVisualPrefab: {fileID: 0}
+  projectileVisualScale: {x: 1, y: 1, z: 1}
+  projectileVisualRotationOffset: 0
+  attackVisualPrefab: {fileID: 7618593490906700998, guid: db2b0dc2c4a49ba4da0f66dcca35903b, type: 3}
+  appliesBleed: 1
+  bleedDamagePerTick: 5
+  bleedDuration: 3
+  bleedTickInterval: 1

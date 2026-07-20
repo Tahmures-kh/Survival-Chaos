@@ -1,0 +1,72 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e8bf20749f608de4ab8ed3bdab0f2061, type: 3}
+  m_Name: GlacialNova
+  m_EditorClassIdentifier: 
+  weaponName: Glacial Nova
+  description: Creates an instant frost burst around the hero, damaging and freezing
+    nearby enemies.
+  cultType: 2
+  orderType: 3
+  attackType: 2
+  damageType: 1
+  scalingAttribute: 2
+  weaponTier: 2
+  behaviorType: 4
+  baseDamage: 10
+  baseCooldown: 3.25
+  attackRange: 4.2
+  attributeScaling: 1.2
+  projectilePrefab: {fileID: 0}
+  projectileVisualPrefab: {fileID: 0}
+  projectileSpeed: 7
+  projectileLifetime: 2.2
+  projectileVisualScale: 0.65
+  projectileVisualRotationOffset: 0
+  pierceCount: 0
+  cleaveRadius: 2.4
+  attackVisualPrefab: {fileID: 0}
+  explodesOnHit: 0
+  explosionRadius: 2.4
+  explosionDamageMultiplier: 0.8
+  canChain: 0
+  chainCount: 2
+  chainRange: 4
+  chainRadius: 4
+  chainDamageMultiplier: 0.7
+  chainEffectPrefab: {fileID: 0}
+  canPierce: 0
+  appliesBleed: 0
+  bleedChance: 0
+  bleedDamage: 0
+  bleedDamagePerTick: 1
+  bleedDuration: 0
+  bleedTickInterval: 1
+  appliesBurn: 0
+  burnChance: 0
+  burnDamage: 0
+  burnDuration: 0
+  burnTickInterval: 1
+  appliesShock: 0
+  shockChance: 0
+  shockDuration: 0
+  appliesSlow: 1
+  slowChance: 1
+  slowPercent: 0.45
+  slowDuration: 1.5
+  appliesFreeze: 1
+  freezeChance: 1
+  freezeDuration: 0.65
+  appliesRoot: 0
+  rootChance: 0
+  rootDuration: 0
+  lore: When the Ninth Seal cracks under Skadi's moon, the battlefield exhales winter.

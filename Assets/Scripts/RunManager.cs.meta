@@ -1,0 +1,13 @@
+fileFormatVersion: 2
+guid: c8c5756fce6ac6542a6a5cc7744c4c5f
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - finalBossPrefab: {fileID: 4601713893200516864, guid: e5ec622a4d4ef4e4591f5e847fcc751c, type: 3}
+  - finalBossSpawnPoint: {instanceID: 0}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

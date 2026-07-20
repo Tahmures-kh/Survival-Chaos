@@ -1,0 +1,70 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 78a2c6cc469b92c4890ca4189fc7da3d, type: 3}
+  m_Name: WeaponDatabase
+  m_EditorClassIdentifier: 
+  allWeapons:
+  - {fileID: 11400000, guid: 9372a781b8bd41a4ba80778a03106b83, type: 2}
+  - {fileID: 11400000, guid: b848e0db53d679148a4a91780612dd42, type: 2}
+  - {fileID: 11400000, guid: b9cc0be4f33be864b925cd043adb3dcf, type: 2}
+  - {fileID: 11400000, guid: 9b5701235c5a6f54fbd3453d4c62ee2a, type: 2}
+  - {fileID: 11400000, guid: 4aaafe201f52cac4fbb9188345b304b0, type: 2}
+  - {fileID: 11400000, guid: 959f37b4993e69f44a78a945fb470a16, type: 2}
+  - {fileID: 11400000, guid: c7fb6eab53a392e468d2f45c538ad4e4, type: 2}
+  - {fileID: 11400000, guid: 1c791168d39b7d84d8e8ce1db4f3d0f3, type: 2}
+  - {fileID: 11400000, guid: 1d1f08542526f414d976243607161922, type: 2}
+  - {fileID: 11400000, guid: 818bf89c5737e744bb910215b7d3cb37, type: 2}
+  - {fileID: 11400000, guid: 0be3fcc08967d464d8267f45833c50b3, type: 2}
+  - {fileID: 11400000, guid: d0ffdc832a62eac48ae6d7abbcfaa804, type: 2}
+  - {fileID: 11400000, guid: 4489e99d8fc610244acca96092afe330, type: 2}
+  - {fileID: 11400000, guid: d767cd98e4a1e024e8e883a04422c933, type: 2}
+  - {fileID: 11400000, guid: 7fbbb80c7c09df944b554a8c808ea576, type: 2}
+  - {fileID: 11400000, guid: 5e5b0c082a11b194aa8cd743cd383c86, type: 2}
+  - {fileID: 11400000, guid: 9bf05fb65c8851d4e9a59fd980cc92e6, type: 2}
+  - {fileID: 11400000, guid: 5cea0939e3cbe03419d0032df5fe27f4, type: 2}
+  - {fileID: 11400000, guid: 98ba6cca650fac84bbfdd67dbabe0c12, type: 2}
+  - {fileID: 11400000, guid: e208e8d455bf12b4a94ba14829e8f664, type: 2}
+  - {fileID: 11400000, guid: c7804d43990135049b7f22720c4fd150, type: 2}
+  - {fileID: 11400000, guid: f376ab7fb33168149be88a471de15026, type: 2}
+  - {fileID: 11400000, guid: a18b48469bb557c4f8ab6b6fe92a6378, type: 2}
+  - {fileID: 11400000, guid: a8e564d53858e8e4b870e2ec61bd26b6, type: 2}
+  - {fileID: 11400000, guid: 35068b80c79869643a4a8db3bdbaafb7, type: 2}
+  commonWeapons:
+  - {fileID: 11400000, guid: 9372a781b8bd41a4ba80778a03106b83, type: 2}
+  - {fileID: 11400000, guid: b9cc0be4f33be864b925cd043adb3dcf, type: 2}
+  - {fileID: 11400000, guid: 4aaafe201f52cac4fbb9188345b304b0, type: 2}
+  - {fileID: 11400000, guid: 959f37b4993e69f44a78a945fb470a16, type: 2}
+  - {fileID: 11400000, guid: c7fb6eab53a392e468d2f45c538ad4e4, type: 2}
+  - {fileID: 11400000, guid: 0be3fcc08967d464d8267f45833c50b3, type: 2}
+  - {fileID: 11400000, guid: d0ffdc832a62eac48ae6d7abbcfaa804, type: 2}
+  - {fileID: 11400000, guid: 4489e99d8fc610244acca96092afe330, type: 2}
+  - {fileID: 11400000, guid: 5e5b0c082a11b194aa8cd743cd383c86, type: 2}
+  - {fileID: 11400000, guid: 9bf05fb65c8851d4e9a59fd980cc92e6, type: 2}
+  - {fileID: 11400000, guid: 5cea0939e3cbe03419d0032df5fe27f4, type: 2}
+  uncommonWeapons:
+  - {fileID: 11400000, guid: b848e0db53d679148a4a91780612dd42, type: 2}
+  - {fileID: 11400000, guid: 9b5701235c5a6f54fbd3453d4c62ee2a, type: 2}
+  - {fileID: 11400000, guid: 818bf89c5737e744bb910215b7d3cb37, type: 2}
+  - {fileID: 11400000, guid: 98ba6cca650fac84bbfdd67dbabe0c12, type: 2}
+  - {fileID: 11400000, guid: e208e8d455bf12b4a94ba14829e8f664, type: 2}
+  rareWeapons:
+  - {fileID: 11400000, guid: 1c791168d39b7d84d8e8ce1db4f3d0f3, type: 2}
+  - {fileID: 11400000, guid: 1d1f08542526f414d976243607161922, type: 2}
+  - {fileID: 11400000, guid: d767cd98e4a1e024e8e883a04422c933, type: 2}
+  - {fileID: 11400000, guid: 7fbbb80c7c09df944b554a8c808ea576, type: 2}
+  - {fileID: 11400000, guid: c7804d43990135049b7f22720c4fd150, type: 2}
+  - {fileID: 11400000, guid: f376ab7fb33168149be88a471de15026, type: 2}
+  epicWeapons:
+  - {fileID: 11400000, guid: a18b48469bb557c4f8ab6b6fe92a6378, type: 2}
+  - {fileID: 11400000, guid: a8e564d53858e8e4b870e2ec61bd26b6, type: 2}
+  legendaryWeapons:
+  - {fileID: 11400000, guid: 35068b80c79869643a4a8db3bdbaafb7, type: 2}

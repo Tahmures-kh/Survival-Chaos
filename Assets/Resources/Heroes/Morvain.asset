@@ -1,0 +1,34 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e3d88211b1f207d408b142ab3efe9fd7, type: 3}
+  m_Name: Morvain
+  m_EditorClassIdentifier: 
+  heroName: Morvain the Unrotting
+  cultTheme: {fileID: 0}
+  description: 'A grave-scholar sustained by stolen years. His flesh mends as fast
+    as it fails.
+
+
+    Class: Intelligence
+
+    Passive: +1.5 HP/s Regeneration
+
+    Starts
+    with: Grave Chill'
+  attributeType: 2
+  startingWeapon: {fileID: 11400000, guid: 5cea0939e3cbe03419d0032df5fe27f4, type: 2}
+  passiveType: 10
+  passiveValue: 1.5
+  coinCost: 4000
+  unlockedByDefault: 0
+  portrait: {fileID: 0}
+  lore: Death misplaced his file. He intends to keep it that way.

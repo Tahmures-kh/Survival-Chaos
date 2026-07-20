@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e3d88211b1f207d408b142ab3efe9fd7, type: 3}
+  m_Name: Vargr
+  m_EditorClassIdentifier: 
+  heroName: Vargr the Flayed
+  cultTheme: {fileID: 0}
+  description: 'A pit-fighter who wears his scars as armor. Every wound he deals
+    feeds him.
+
+
+    Class: Strength
+
+    Passive: 8% Lifesteal
+
+    Starts with:
+    Gorehowl'
+  attributeType: 0
+  startingWeapon: {fileID: 11400000, guid: 5e5b0c082a11b194aa8cd743cd383c86, type: 2}
+  passiveType: 8
+  passiveValue: 0.08
+  coinCost: 4000
+  unlockedByDefault: 0
+  portrait: {fileID: 0}
+  lore: They flayed him in the pits of the Crimson Rite. He walked out carrying the
+    knife.

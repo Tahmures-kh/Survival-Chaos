@@ -1,0 +1,72 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e8bf20749f608de4ab8ed3bdab0f2061, type: 3}
+  m_Name: VinePrison 1
+  m_EditorClassIdentifier: 
+  weaponName: Vine Prison
+  description: An area spell that bursts roots from the ground and traps nearby enemies.
+  cultType: 4
+  orderType: 4
+  attackType: 2
+  damageType: 1
+  scalingAttribute: 2
+  weaponTier: 2
+  behaviorType: 1
+  baseDamage: 18
+  baseCooldown: 2.6
+  attackRange: 5.5
+  attributeScaling: 1.15
+  projectilePrefab: {fileID: 8038328347286704134, guid: b40cfb2494104f44684a7ce37c056481, type: 3}
+  projectileVisualPrefab: {fileID: 5378723351836421901, guid: 7e9f8809f4efa6141946653bfc94781d, type: 3}
+  projectileSpeed: 6.5
+  projectileLifetime: 2.2
+  projectileVisualScale: 1.15
+  projectileVisualRotationOffset: 0
+  pierceCount: 0
+  cleaveRadius: 1.5
+  attackVisualPrefab: {fileID: 0}
+  explodesOnHit: 1
+  explosionRadius: 2.3
+  explosionDamageMultiplier: 0.75
+  canChain: 0
+  chainCount: 2
+  chainRange: 4
+  chainRadius: 4
+  chainDamageMultiplier: 0.7
+  chainEffectPrefab: {fileID: 0}
+  canPierce: 0
+  appliesBleed: 0
+  bleedChance: 0
+  bleedDamage: 0
+  bleedDamagePerTick: 1
+  bleedDuration: 0
+  bleedTickInterval: 1
+  appliesBurn: 0
+  burnChance: 0
+  burnDamage: 0
+  burnDuration: 0
+  burnTickInterval: 1
+  appliesShock: 0
+  shockChance: 0
+  shockDuration: 0
+  appliesSlow: 0
+  slowChance: 0
+  slowPercent: 0
+  slowDuration: 0
+  appliesFreeze: 0
+  freezeChance: 0
+  freezeDuration: 0
+  appliesRoot: 1
+  rootChance: 1
+  rootDuration: 1.15
+  lore: The Ancient Fiends do not build cages. They teach the ground to close its
+    hand.

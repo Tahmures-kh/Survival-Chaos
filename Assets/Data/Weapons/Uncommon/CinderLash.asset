@@ -1,0 +1,71 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e8bf20749f608de4ab8ed3bdab0f2061, type: 3}
+  m_Name: CinderLash
+  m_EditorClassIdentifier: 
+  weaponName: Cinder Lash
+  description: A whip of smoldering chain that sets the horde alight.
+  cultType: 1
+  orderType: 6
+  attackType: 0
+  damageType: 1
+  scalingAttribute: 0
+  weaponTier: 1
+  behaviorType: 0
+  baseDamage: 18
+  baseCooldown: 1
+  attackRange: 2.8
+  attributeScaling: 1
+  projectilePrefab: {fileID: 0}
+  projectileVisualPrefab: {fileID: 0}
+  projectileSpeed: 8
+  projectileLifetime: 3
+  projectileVisualScale: 1
+  projectileVisualRotationOffset: 0
+  pierceCount: 0
+  cleaveRadius: 2.2
+  attackVisualPrefab: {fileID: 7618593490906700998, guid: db2b0dc2c4a49ba4da0f66dcca35903b, type: 3}
+  explodesOnHit: 0
+  explosionRadius: 2
+  explosionDamageMultiplier: 1
+  canChain: 0
+  chainCount: 2
+  chainRange: 4
+  chainRadius: 4
+  chainDamageMultiplier: 0.7
+  chainEffectPrefab: {fileID: 0}
+  canPierce: 0
+  appliesBleed: 0
+  bleedChance: 0
+  bleedDamage: 0
+  bleedDamagePerTick: 1
+  bleedDuration: 0
+  bleedTickInterval: 1
+  appliesBurn: 1
+  burnChance: 0.4
+  burnDamage: 3
+  burnDuration: 3
+  burnTickInterval: 1
+  appliesShock: 0
+  shockChance: 0
+  shockDuration: 0
+  appliesSlow: 0
+  slowChance: 0
+  slowPercent: 0
+  slowDuration: 0
+  appliesFreeze: 0
+  freezeChance: 0
+  freezeDuration: 0
+  appliesRoot: 0
+  rootChance: 0
+  rootDuration: 0
+  lore: Each crack of the lash is a promise kept to the Flame Court.

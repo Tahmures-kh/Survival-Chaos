@@ -1,0 +1,72 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e8bf20749f608de4ab8ed3bdab0f2061, type: 3}
+  m_Name: Thornbinder 1
+  m_EditorClassIdentifier: 
+  weaponName: Thornbinder
+  description: A living bow that pins prey with thorned arrows.
+  cultType: 4
+  orderType: 2
+  attackType: 1
+  damageType: 0
+  scalingAttribute: 1
+  weaponTier: 0
+  behaviorType: 1
+  baseDamage: 9
+  baseCooldown: 1.15
+  attackRange: 6
+  attributeScaling: 0.85
+  projectilePrefab: {fileID: 8038328347286704134, guid: b40cfb2494104f44684a7ce37c056481, type: 3}
+  projectileVisualPrefab: {fileID: 8038328347286704134, guid: 882736731047c21448d0d22905eac3ff, type: 3}
+  projectileSpeed: 8.5
+  projectileLifetime: 2.4
+  projectileVisualScale: 0.9
+  projectileVisualRotationOffset: 0
+  pierceCount: 0
+  cleaveRadius: 1.5
+  attackVisualPrefab: {fileID: 0}
+  explodesOnHit: 0
+  explosionRadius: 2
+  explosionDamageMultiplier: 1
+  canChain: 0
+  chainCount: 2
+  chainRange: 4
+  chainRadius: 4
+  chainDamageMultiplier: 0.7
+  chainEffectPrefab: {fileID: 0}
+  canPierce: 0
+  appliesBleed: 0
+  bleedChance: 0
+  bleedDamage: 0
+  bleedDamagePerTick: 1
+  bleedDuration: 0
+  bleedTickInterval: 1
+  appliesBurn: 0
+  burnChance: 0
+  burnDamage: 0
+  burnDuration: 0
+  burnTickInterval: 1
+  appliesShock: 0
+  shockChance: 0
+  shockDuration: 0
+  appliesSlow: 0
+  slowChance: 0
+  slowPercent: 0
+  slowDuration: 0
+  appliesFreeze: 0
+  freezeChance: 0
+  freezeDuration: 0
+  appliesRoot: 1
+  rootChance: 0.22
+  rootDuration: 0.75
+  lore: The first Thornbinder was grown from the bowstring of a ranger who refused
+    to retreat from the Ancient Grove.

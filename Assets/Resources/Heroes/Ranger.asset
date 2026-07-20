@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e3d88211b1f207d408b142ab3efe9fd7, type: 3}
+  m_Name: Ranger
+  m_EditorClassIdentifier: 
+  heroName: Ranger
+  cultTheme: {fileID: 11400000, guid: 23abd8e5fd15628489ded9dc5ed3ed3b, type: 2}
+  description: Fast ranged hero with bonus projectile speed.
+  attributeType: 1
+  startingWeapon: {fileID: 11400000, guid: 9372a781b8bd41a4ba80778a03106b83, type: 2}
+  passiveType: 5
+  passiveValue: 0.15
+  coinCost: 3000
+  unlockedByDefault: 0
+  portrait: {fileID: 0}
+  lore: 

@@ -1,0 +1,72 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e8bf20749f608de4ab8ed3bdab0f2061, type: 3}
+  m_Name: CrownOfTheFallenGod
+  m_EditorClassIdentifier: 
+  weaponName: Crown of the Fallen God
+  description: Hurls a dying star. Detonates, chains, burns, and slows all it touches.
+  cultType: 6
+  orderType: 3
+  attackType: 2
+  damageType: 1
+  scalingAttribute: 2
+  weaponTier: 4
+  behaviorType: 1
+  baseDamage: 70
+  baseCooldown: 2.6
+  attackRange: 9
+  attributeScaling: 1.4
+  projectilePrefab: {fileID: 8038328347286704134, guid: b40cfb2494104f44684a7ce37c056481, type: 3}
+  projectileVisualPrefab: {fileID: 5378723351836421901, guid: 7e9f8809f4efa6141946653bfc94781d, type: 3}
+  projectileSpeed: 6.5
+  projectileLifetime: 3
+  projectileVisualScale: 1
+  projectileVisualRotationOffset: 0
+  pierceCount: 0
+  cleaveRadius: 1.3
+  attackVisualPrefab: {fileID: 0}
+  explodesOnHit: 1
+  explosionRadius: 3.8
+  explosionDamageMultiplier: 1.2
+  canChain: 1
+  chainCount: 3
+  chainRange: 4
+  chainRadius: 5.5
+  chainDamageMultiplier: 0.6
+  chainEffectPrefab: {fileID: 0}
+  canPierce: 0
+  appliesBleed: 0
+  bleedChance: 0
+  bleedDamage: 0
+  bleedDamagePerTick: 5
+  bleedDuration: 3
+  bleedTickInterval: 1
+  appliesBurn: 1
+  burnChance: 0.5
+  burnDamage: 6
+  burnDuration: 4
+  burnTickInterval: 0.8
+  appliesShock: 0
+  shockChance: 0
+  shockDuration: 0
+  appliesSlow: 1
+  slowChance: 0.4
+  slowPercent: 0.35
+  slowDuration: 2
+  appliesFreeze: 0
+  freezeChance: 0
+  freezeDuration: 0
+  appliesRoot: 0
+  rootChance: 0
+  rootDuration: 0
+  lore: 'Its wearer was worshipped, then abandoned, then worse: forgotten. The crown
+    remembers.'
